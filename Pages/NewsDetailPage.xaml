@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="NewsApp.Pages.NewsDetailPage">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15" Padding="10">
+
+            <Image x:Name="Img"
+                   HeightRequest="250"
+                   Aspect="AspectFill" />
+
+            <Label x:Name="LblTitle"
+                   FontSize="24"
+                   FontAttributes="Bold" />
+
+            <Label x:Name="LblContent"
+                   FontSize="16" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
